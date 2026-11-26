@@ -1,4 +1,4 @@
-# RAJSHREE MUSIC BOT (MADARAMUSIC)
+# SHUBH MUSIC BOT (MADARAMUSIC)
 
 A Telegram Music Player bot that plays music in Telegram voice chats.
 Built with Python using Pyrogram/Kurigram and Py-Tgcalls.
@@ -30,7 +30,7 @@ Set these in the Secrets/Environment Variables panel:
 - `MUST_JOIN` — your channel username to force users to join (leave empty to disable)
 - `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET` — for Spotify support
 - `BOT_USERNAME` — your bot's Telegram username (without @)
-- `BOT_NAME` — display name (default: Rajshree)
+- `BOT_NAME` — display name (default: Shubh)
 
 ### Cookies (for yt-dlp, recommended)
 Drop YouTube cookie `.txt` files (Netscape format) into `MADARAMUSIC/assets/`  
@@ -58,7 +58,7 @@ python3 -m MADARAMUSIC
 
 ## User Preferences
 - Package name: MADARAMUSIC (renamed from SHUKLAMUSIC)
-- Bot branding: RAJSHREE MUSIC
+- Bot branding: SHUBH MUSIC
 - Bot owner display name: MADARA
 - YouTube backend: direct yt-dlp (no Shruti/external API)
 - No premium emojis anywhere in the bot

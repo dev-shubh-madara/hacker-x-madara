@@ -1,5 +1,5 @@
 # -----------------------------------------------
-# 🔸 RAJSHREE MUSIC BOT
+# 🔸 SHUBH MUSIC BOT
 # 🔹 Developed & Owned by: MADARA
 # 📅 Copyright © 2025 – All Rights Reserved
 # -----------------------------------------------
@@ -77,7 +77,7 @@ WORD_BANK = [
 
 PURPLE_TOP = (88, 24, 138)
 PURPLE_BOTTOM = (35, 8, 66)
-BRAND_TEXT = "RAJSHREE MUSIC"
+BRAND_TEXT = "SHUBH MUSIC"
 
 
 def _purple_canvas(size=(800, 400)):

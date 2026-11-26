@@ -1,5 +1,5 @@
 # -----------------------------------------------
-# 🔸 RAJSHREE MUSIC — MustJoin (Owner-Controlled)
+# 🔸 SHUBH MUSIC — MustJoin (Owner-Controlled)
 # 🔹 Set MUST_JOIN env var to your channel username
 #    to require users to join before using the bot.
 #    Leave it empty (default) to disable this feature.

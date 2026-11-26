@@ -1,5 +1,5 @@
 # -----------------------------------------------
-# 🔸 RAJSHREE MUSIC BOT
+# 🔸 SHUBH MUSIC BOT
 # 🔹 Developed & Owned by: MADARA
 # 📅 Copyright © 2025 – All Rights Reserved
 # -----------------------------------------------

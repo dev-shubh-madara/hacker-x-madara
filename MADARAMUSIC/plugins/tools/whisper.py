@@ -1,5 +1,5 @@
 # -----------------------------------------------
-# 🔸 RAJSHREE MUSIC BOT
+# 🔸 SHUBH MUSIC BOT
 # 🔹 Developed & Owned by: MADARA
 # 📅 Copyright © 2025 – All Rights Reserved
 # -----------------------------------------------
@@ -116,7 +116,7 @@ async def in_help():
         InlineQueryResultArticle(
             title="💒 Whisper",
             description=f"@SapnaMusicRobot [USERNAME | ID] [TEXT]",
-            input_message_content=InputTextMessageContent(f"**📍Usage:**\n\n@RAJSHREE_MUSIC_GMS_op_bot (Target Username or ID) (Your Message).\n\n**Example:**\n@RAJSHREE_MUSIC_GMS_op_bot @username I Wanna Send You A Message"),
+            input_message_content=InputTextMessageContent(f"**📍Usage:**\n\n@SHUBH_MUSIC_GMS_op_bot (Target Username or ID) (Your Message).\n\n**Example:**\n@SHUBH_MUSIC_GMS_op_bot @username I Wanna Send You A Message"),
             thumb_url="https://files.catbox.moe/gaz9cc.jpg",
             reply_markup=switch_btn
         )

@@ -1,5 +1,5 @@
 # -----------------------------------------------
-# 🔸 RAJSHREE MUSIC BOT
+# 🔸 SHUBH MUSIC BOT
 # 🔹 Developed & Owned by: MADARA
 # 📅 Copyright © 2025 – All Rights Reserved
 #
@@ -28,9 +28,9 @@ if not API_ID or not API_HASH or not BOT_TOKEN:
 
 # ─── Bot & Owner Info ────────────────────────────────────────────────────────
 OWNER_USERNAME  = getenv("OWNER_USERNAME", "Madara_x_coder_aura")
-BOT_USERNAME    = getenv("BOT_USERNAME", "RAJSHREE_MUSIC_GMS_op_bot")
-BOT_NAME        = getenv("BOT_NAME", "Rajshree")
-ASSUSERNAME     = getenv("ASSUSERNAME", "RajshreeAssistant")
+BOT_USERNAME    = getenv("BOT_USERNAME", "SHUBH_MUSIC_GMS_op_bot")
+BOT_NAME        = getenv("BOT_NAME", "Shubh")
+ASSUSERNAME     = getenv("ASSUSERNAME", "ShubhAssistant")
 
 # ─── MongoDB ─────────────────────────────────────────────────────────────────
 MONGO_DB_URI = getenv("MONGO_DB_URI", None)
@@ -51,8 +51,8 @@ GIT_TOKEN       = getenv("GIT_TOKEN", None)
 
 # ─── Support Links ───────────────────────────────────────────────────────────
 # Set these in your environment variables to point to your own channels/groups.
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/rajshreemusic")
-SUPPORT_CHAT    = getenv("SUPPORT_CHAT",    "https://t.me/rajshreemusichat")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/shubhmusic")
+SUPPORT_CHAT    = getenv("SUPPORT_CHAT",    "https://t.me/shubhmusichat")
 
 # ─── Assistant Settings ──────────────────────────────────────────────────────
 AUTO_LEAVING_ASSISTANT     = getenv("AUTO_LEAVING_ASSISTANT", "True")

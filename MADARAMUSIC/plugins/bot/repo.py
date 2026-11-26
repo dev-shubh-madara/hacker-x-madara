@@ -7,7 +7,7 @@ from MADARAMUSIC.utils.errors import capture_err
 import httpx
 
 start_txt = (
-    "🌟 🎶 <b>ʀᴀᴊsʜʀᴇᴇ ᴍᴜsɪᴄ</b> 🎶 🌟\n\n"
+    "🌟 🎶 <b>sʜᴜʙʜ ᴍᴜsɪᴄ</b> 🎶 🌟\n\n"
     "✨ ʙᴀᴅᴀ ᴀᴀʏᴀ ʙᴏᴛ sᴛᴀᴛs ᴅᴇᴋʜɴᴇ,\n"
     "💗 ᴘᴀʜʟᴇ ᴀᴘɴɪ ʟɪɢᴇ ᴋᴇ sᴛᴀᴛs sᴜᴅʜᴀʀ ᴊᴀᴀᴋᴇ !\n\n"
     "<pre>|| ➡️ ᴜᴩᴛɪᴍᴇ    :  𝟷ʜ:𝟹𝟺ᴍ:𝟻𝟺s\n"
